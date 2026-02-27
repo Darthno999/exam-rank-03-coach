@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Coach technique pour l'Exam Rank 03 de 42 — Révision structurée, exercices, debug, simulation.">
+  <meta name="theme-color" content="#0a0a1a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Exam Rank 03 — Coach</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" role="banner">
+    <div class="header-left">
+      <button class="burger" id="burger" aria-label="Menu de navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="#/" class="header-logo">🎯 E03 Coach</a>
+      <nav class="header-nav" role="navigation" aria-label="Navigation principale">
+        <a href="#/">Dashboard</a>
+        <a href="#/comprendre">Méthode</a>
+        <a href="#/revue">Revue</a>
+        <a href="#/simulation">Simulation</a>
+        <a href="#/jourj">Jour J</a>
+      </nav>
+    </div>
+    <div class="header-right">
+      <div class="timer-widget" aria-label="Timer">
+        <button id="timer-play" title="Démarrer/Pauser le timer">▶</button>
+        <span id="timer-display">00:00</span>
+        <button id="timer-reset" title="Réinitialiser le timer">↺</button>
+      </div>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Changer le thème">☀️</button>
+    </div>
+  </header>
+
+  <!-- Layout -->
+  <div class="app-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar" role="complementary" aria-label="Navigation exercices">
+      <div class="sidebar-section">
+        <div class="sidebar-section-title">Navigation</div>
+        <a href="#/" class="sidebar-link">🏠 Dashboard</a>
+        <a href="#/comprendre" class="sidebar-link">🧠 Comprendre l'exam</a>
+      </div>
+      <div class="sidebar-section">
+        <div class="sidebar-section-title">Exercices</div>
+        <div id="sidebar-exercises"></div>
+      </div>
+      <div class="sidebar-section">
+        <div class="sidebar-section-title">Outils</div>
+        <a href="#/revue" class="sidebar-link">🔎 Revue de code</a>
+        <a href="#/simulation" class="sidebar-link">🎲 Simulation</a>
+        <a href="#/jourj" class="sidebar-link">🏁 Jour J</a>
+      </div>
+    </aside>
+
+    <!-- Sidebar backdrop (mobile) -->
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <!-- Main content -->
+    <main class="main-content" id="app-content" role="main">
+      <!-- Content rendered by router -->
+    </main>
+
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
